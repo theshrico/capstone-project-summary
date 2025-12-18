@@ -47,3 +47,5 @@ persistent exploitation.
 ## Conclusion
 The project demonstrated how multiple moderate issues can combine into a critical security failure
 when proper controls are not enforced.
+
+A sanitized version of the original capstone report is included for additional context.
